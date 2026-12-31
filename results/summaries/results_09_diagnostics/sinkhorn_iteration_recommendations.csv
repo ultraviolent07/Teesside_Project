@@ -1,0 +1,5 @@
+run,treatment,stage,calculation,criterion,first_passing_iteration
+08,IgG,joint,population_divergence,population value within 1% of 2048-iteration reference,20
+08,aTrem2,joint,population_divergence,population value within 1% of 2048-iteration reference,20
+08,IgG,joint,population_gradient,gradient relative error < 5% and cosine > 0.999,160
+08,aTrem2,joint,population_gradient,gradient relative error < 5% and cosine > 0.999,320

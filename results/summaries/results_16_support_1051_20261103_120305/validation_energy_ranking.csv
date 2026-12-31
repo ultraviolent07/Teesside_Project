@@ -1,0 +1,13 @@
+method,energy
+gaussian_reference_raw,0.7738309963797848
+linear_unconstrained_raw,0.7974893135220046
+mean_shift,0.8120004840394522
+gaussian_reference_projected,0.8420815260596659
+gaussian_reference_clip,0.8512643878993269
+mean_shift_clipped,0.8717415777767541
+boundary_trained,1.0071852011974014
+linear_unconstrained_projected,1.0434409661647142
+positive_rates,1.0569839643851184
+linear_unconstrained_clip,1.0617534621849158
+identity,1.143191215538834
+centroid,9.013205782339865

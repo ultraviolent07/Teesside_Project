@@ -1,0 +1,31 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "hidden": 256,
+  "steps": 12000,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "sigma_reference": 1.0,
+  "kinetic_weight": 0.01,
+  "boundary_weight": 0.1,
+  "production_bias": -5.0,
+  "time_clip": 0.001,
+  "log_every": 100,
+  "validate_every": 1000,
+  "patience_checks": 6,
+  "min_delta": 0.0001,
+  "solver_steps": 100,
+  "metric_max_cells": 128,
+  "metric_repeats": 5,
+  "geo_k": 30,
+  "geo_tau": 1.0,
+  "geo_epsilon": 0.1,
+  "sinkhorn_iter": 10000,
+  "sinkhorn_tol": 1e-06,
+  "detection_threshold": 0.1,
+  "solver_probe_cells": 64
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "hidden": 256,
+  "sigma": 1.0,
+  "batch_size": 128,
+  "steps": 8000,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "score_weight": 1.0,
+  "time_clip": 0.001,
+  "log_every": 100,
+  "validation_every": 1000,
+  "solver_steps_per_interval": 100,
+  "metric_max_cells": 128,
+  "metric_repeats": 3,
+  "geo_k": 30,
+  "geo_tau": 1.0,
+  "geo_epsilon": 2.0,
+  "sinkhorn_iter": 10000,
+  "sinkhorn_tol": 1e-05
+}

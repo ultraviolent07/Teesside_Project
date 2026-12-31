@@ -1,0 +1,15 @@
+# Large data and full run artifacts are kept in the linked Drive folder.
+*.h5ad
+*.h5
+*.tar
+*.tar.gz
+*.zip
+*.pt
+*.pth
+*.npz
+*.ckpt
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

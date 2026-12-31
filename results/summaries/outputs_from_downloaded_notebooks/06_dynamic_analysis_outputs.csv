@@ -1,0 +1,4 @@
+quantity,value,unit_or_description
+final_optimal_rescue_force_alpha,0.7902,model output
+positive_eigenvalues,0,count
+negative_eigenvalues,50,count

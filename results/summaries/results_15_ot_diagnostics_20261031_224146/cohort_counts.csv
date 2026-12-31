@@ -1,0 +1,11 @@
+Treatment,hour,partition,n
+IgG,12,train,385
+IgG,24,train,946
+IgG,24,val_24h,105
+IgG,36,train,514
+IgG,48,test_48h,80
+aTrem2,12,train,716
+aTrem2,24,train,355
+aTrem2,24,val_24h,39
+aTrem2,36,train,348
+aTrem2,48,test_48h,29

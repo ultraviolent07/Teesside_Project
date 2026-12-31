@@ -1,0 +1,11 @@
+run,experiment,full_archive_or_source,status,tracked_evidence,notebook_output_status
+08,myeloid VAE-ODE checkpoint files from notebook 08,8_results/*.zip,present,08 model checkpoints only; table outputs embedded in downloaded notebook,complete run metrics also transcribed in notebook output
+09,saved-run diagnostics for 08,9_diag_results/results_09_diagnostics.zip,present,diagnostic CSVs copied into results/summaries,notebook has no output in local or Downloads copy
+10,energy-focused myeloid VAE-ODE,results_10_energy_myeloid_20261021_214141.zip,present,summary/audit CSVs copied into results/summaries,downloaded notebook outputs also included
+11,original07 myeloid leakage-fixed,results_11_original07_myeloid_20261022_063907.zip,present,summary/audit CSVs copied into results/summaries,downloaded notebook outputs also included
+12,scNODE-style treatment-conditioned myeloid,results_12_scNODE_myeloid_20261022_081412.zip,present,summary/audit CSVs copied into results/summaries,downloaded notebook output included under canonical filename
+13,SF2M-style Exact and Geo ODE/SDE,results_13_sf2m_20261030_044833.zip,present,summary/audit CSVs copied into results/summaries,downloaded notebook outputs also included
+14,SF2M-style velocity penalty and epsilon comparison,results_14_sf2m_velocity_20261031_233417.zip,present,summary/audit CSVs copied into results/summaries,downloaded notebook output has partial logs; ZIP is the full metric record
+15,Geo OT pairing diagnostics,results_15_ot_diagnostics_20261031_224146.zip,present,diagnostic CSVs copied into results/summaries,downloaded notebook outputs also included
+16,"1,051-gene nonnegative support comparison",results_16_support_1051_20261103_120305.zip,present,summary/audit CSVs copied into results/summaries,downloaded notebook outputs also included
+17,positive-rate spread ablation,results_17 archive,not found,partial notebook output only,no complete run archive or final table

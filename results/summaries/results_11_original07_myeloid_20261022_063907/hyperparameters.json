@@ -1,0 +1,22 @@
+{
+  "seed": 2026,
+  "epochs": 150,
+  "batch_size": 256,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "beta_kl": 0.01,
+  "lambda_sep": 1.0,
+  "lambda_vel": 0.01,
+  "biological_margins": {
+    "12.0": 0.4704,
+    "24.0": 0.422
+  },
+  "scheduler_patience": 15,
+  "early_stopping_patience": 25,
+  "max_ot_samples": 2000,
+  "metric_repeats": 5,
+  "metric_max_cells": 256,
+  "arrow_count": 40,
+  "ode_rtol": 1e-07,
+  "ode_atol": 1e-09
+}

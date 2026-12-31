@@ -1,0 +1,27 @@
+folder,staged_notebook_filename,downloaded_source_filename,code_cells,code_cells_with_outputs,local_result_record,colab_extraction_needed
+implementation,01_preprocess.ipynb,existing local project copy,7,0,No saved cell outputs. Preprocessing artifacts and provenance are tracked separately.,"Optional, only if execution details are missing."
+implementation,01b_Extract_PCA_Mappings.ipynb,existing local project copy,7,0,No saved cell outputs. Preprocessing artifacts and provenance are tracked separately.,"Optional, only if execution details are missing."
+implementation,02_train_and_evaluate.ipynb,existing local project copy,15,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,02_train_and_evaluate_50.ipynb,existing local project copy,16,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,02_train_and_evaluate_50_TrajectoryNet.ipynb,existing local project copy,18,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,03_train_and_evaluate_50_TrueNODE.ipynb,existing local project copy,17,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,03b_train_and_evaluate_50_TrueNODE_Exact1to1.ipynb,03b_train_and_evaluate_50_TrueNODE_Exact1to1.ipynb,19,9,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,04_PointOfNoReturn_Analysis.ipynb,existing local project copy,9,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,05_ControlAffine_TrueNODE_Analysis.ipynb,05_ControlAffine_TrueNODE_Analysis.ipynb,10,10,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,06_TrueNODE_Dynamic_Analysis.ipynb,06_TrueNODE_Dynamic_Analysis.ipynb,9,8,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,07_VAE_Conditional_ODE.ipynb,07_VAE_Conditional_ODE.ipynb,10,8,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,07b_Myeloid_VAE_Conditional_ODE.ipynb,07b_Myeloid_VAE_Conditional_ODE.ipynb,14,8,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,08_Myeloid_VAE_Conditional_ODE.ipynb,08-myeloid-vae-conditional-ode.ipynb,8,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,09_Myeloid_Saved_Run_Diagnostics.ipynb,existing local project copy,9,0,No notebook outputs. The results_09 diagnostics archive and its CSVs are present.,No for metrics. Optional for notebook logs.
+implementation,10_Myeloid_Energy_VAE_Conditional_ODE.ipynb,10-myeloid-energy-vae.ipynb,7,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,11_Original07_Myeloid_LeakageFixed.ipynb,11_Original07_Myeloid_LeakageFixed.ipynb,9,8,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,12_scNODE_Style_Treatment_Conditioned_Myeloid.ipynb,scnode-implementation-zman.ipynb,7,7,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,13_SF2M_Exact_Geo_Myeloid_GeneSpace.ipynb,13_SF2M_Exact_Geo_Myeloid_GeneSpace.ipynb,8,6,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,14_SF2M_Kinetic_Velocity_Myeloid.ipynb,14_SF2M_Kinetic_Velocity_Myeloid.ipynb,8,2,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,15_Geo_OT_Pairing_Diagnostics.ipynb,15_Geo_OT_Pairing_Diagnostics.ipynb,5,4,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,16_Geo_ODE_Nonnegative_Support_1051.ipynb,16_Geo_ODE_Nonnegative_Support_1051.ipynb,9,8,Saved code-cell outputs are embedded in this staged notebook.,No.
+implementation,17_Geo_Positive_Rates_Spread_Ablation.ipynb,17_Geo_Positive_Rates_Spread_Ablation.ipynb,9,5,Saved output is partial. CPU run stopped during seed 44 spread variant. Seed 43 spread variant has extreme validation values. No final results table or complete ZIP.,No more extraction needed for this copy. Add a complete run archive only if one exists.
+eda,Zman_Analysis_final.ipynb,existing local project copy,10,9,Saved code-cell outputs are embedded in this staged notebook.,No.
+eda,Zman_Dataset_Analysis_FINAL.ipynb,existing local project copy,8,8,Saved code-cell outputs are embedded in this staged notebook.,No.
+eda,Zman_EDA.ipynb,existing local project copy,30,29,Saved code-cell outputs are embedded in this staged notebook.,No.
+eda,Zman_seq_data_final.ipynb,existing local project copy,40,36,Saved code-cell outputs are embedded in this staged notebook.,No.

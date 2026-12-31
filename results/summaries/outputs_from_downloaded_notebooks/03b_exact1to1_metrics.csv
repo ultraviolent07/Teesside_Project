@@ -1,0 +1,5 @@
+hour,metric_space,w2,mmd,energy_distance,notebook_output_note
+24,latent,8.184433,0.003087,0.853963,Printed output
+24,gene,8.184433,0.003087,0.853944,Printed output
+48,latent,9.35512,0.060544,2.642992,Printed output; POT warned max iterations reached before optimality
+48,gene,9.355247,0.060538,2.642963,Printed output; POT warned max iterations reached before optimality

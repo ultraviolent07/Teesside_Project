@@ -1,0 +1,38 @@
+{
+  "seed": 2026,
+  "latent_dim": 50,
+  "encoder_hidden": null,
+  "decoder_hidden": [
+    50,
+    50
+  ],
+  "drift_hidden": [
+    50,
+    50
+  ],
+  "std_floor": 1e-06,
+  "pretrain_iters": 200,
+  "pretrain_lr": 0.001,
+  "pretrain_kl_coeff": 0.0,
+  "epochs": 10,
+  "iters_per_epoch": 100,
+  "batch_size": 32,
+  "ot_target_batch": 200,
+  "lr": 0.001,
+  "adam_betas": [
+    0.95,
+    0.99
+  ],
+  "latent_coeff": 1.0,
+  "blur": 0.05,
+  "scaling": 0.5,
+  "ode_step": 0.1,
+  "validate_every": 100,
+  "validation_cells": 128,
+  "selection": "last",
+  "n_sim_cells": 2000,
+  "prediction_batch_size": 256,
+  "metric_repeats": 5,
+  "metric_max_cells": 256,
+  "arrow_count": 40
+}
