@@ -8,9 +8,10 @@ This folder contains project notebooks, source scripts, preprocessing records, r
 2. [Data and preprocessing](docs/data_and_preprocessing.md)
 3. [Methods and objectives](docs/methods_and_objectives.md)
 4. [Experiment chronology](docs/experiment_chronology.md)
-5. [Results summary](docs/results_summary.md)
-6. [Open work](docs/open_work.md)
-7. [Notebook inventory](docs/notebook_recovery_inventory.csv)
+5. [Notebook guide](docs/notebook_guide.md)
+6. [Results summary](docs/results_summary.md)
+7. [Open work](docs/open_work.md)
+8. [Notebook inventory](docs/notebook_recovery_inventory.csv)
 
 ## Google Drive
 
